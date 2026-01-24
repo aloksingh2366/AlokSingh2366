@@ -1,4 +1,4 @@
-<!--# 💫 About Me:
+# 💫 About Me:
 ❖ C, C++,<br>❖ Java<br>❖ HTML, CSS, JavaScript<br>❖ Python<br>❖ Database & Tools: SQL, Microsoft Office Suite (Word, Excel, PowerPoint),Supabase.<br>❖ Version control: Git and GitHub<br>❖ Other Skills: Technical Documentation, Presentations, and Report Preparation<br>node.js, angular.js, mongodb express.js
 
 
@@ -15,8 +15,11 @@
 ---
 [![](https://visitcount.itsvg.in/api?id=aloksingh2366&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->-->
-<h1 align="center">Hi 👋, I'm ALOK SINGH SUMAN</h1>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+
+
+<!--<h1 align="center">Hi 👋, I'm ALOK SINGH SUMAN</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=aloksingh2366" alt="aloksingh2366" /></a> </p>
@@ -37,5 +40,5 @@
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=aloksingh2366&show_icons=true&locale=en" alt="aloksingh2366" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aloksingh2366&" alt="aloksingh2366" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aloksingh2366&" alt="aloksingh2366" /></p>-->
 
