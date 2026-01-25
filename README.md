@@ -1,4 +1,13 @@
 # 💫 About Me:
+
+Hi, I'm Alok Singh Suman 👋
+I'm a B.Tech student and an aspiring Software Developer with a strong interest in building real-world applications and solving practical problems through technology. I have a solid foundation in web development and databases, and I enjoy turning ideas into functional and user-friendly projects.
+
+I’m passionate about writing clean, readable, and efficient code, continuously improving my problem-solving skills, and learning new tools and technologies to grow as a developer. I believe in learning by doing and enjoy working on hands-on projects that help me gain real-world experience.
+
+Always eager to learn, collaborate, and take on new challenges in the tech world. 🚀
+
+Skills:<hr>
 ❖ C, C++,<br>❖ Java<br>❖ HTML, CSS, JavaScript<br>❖ Python<br>❖ Database & Tools: SQL, Microsoft Office Suite (Word, Excel, PowerPoint),Supabase.<br>❖ Version control: Git and GitHub<br>❖ Other Skills: Technical Documentation, Presentations, and Report Preparation<br>node.js, angular.js, mongodb express.js
 
 
