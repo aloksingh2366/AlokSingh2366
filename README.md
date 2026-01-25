@@ -8,7 +8,7 @@ I’m passionate about writing clean, readable, and efficient code, continuously
 Always eager to learn, collaborate, and take on new challenges in the tech world. 🚀
 
 <hr>
-Skills:
+Skills:<br>
 ❖ C, C++,<br>❖ Java<br>❖ HTML, CSS, JavaScript<br>❖ Python<br>❖ Database & Tools: SQL, Microsoft Office Suite (Word, Excel, PowerPoint),Supabase.<br>❖ Version control: Git and GitHub<br>❖ Other Skills: Technical Documentation, Presentations, and Report Preparation<br>node.js, angular.js, mongodb express.js
 
 
