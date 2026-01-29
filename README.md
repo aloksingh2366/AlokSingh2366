@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Me::
 
 Hi, I'm Alok Singh Suman 👋
 I'm a B.Tech student and an aspiring Software Developer with a strong interest in building real-world applications and solving practical problems through technology. I have a solid foundation in web development and databases, and I enjoy turning ideas into functional and user-friendly projects.
